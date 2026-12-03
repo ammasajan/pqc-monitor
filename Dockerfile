@@ -33,4 +33,4 @@ EXPOSE 5000
 ENV PYTHONUNBUFFERED=1
 
 # Default: run dashboard
-CMD ["python3", "pqc_monitor.py", "dashboard", "--", "--host", "0.0.0.0"]
+CMD ["python3", "pqc_monitor.py", "dashboard"]
