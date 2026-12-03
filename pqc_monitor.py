@@ -336,7 +336,8 @@ def dashboard(ctx):
     click.echo("   Default admin: username=admin  password=changeme123")
     click.echo("   ⚠  Change the default password immediately!")
     click.echo("   Press Ctrl+C to stop")
-    app.run(host=host, port=port, debug=False)
+    #app.run(host=host, port=port, debug=False)
+    app.run(host="0.0.0.0", port=5000, debug=False)
 
 
 @cli.command()
